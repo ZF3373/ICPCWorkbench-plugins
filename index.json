@@ -1,4 +1,53 @@
 {
   "version": 1,
-  "plugins": []
+  "plugins": [
+    {
+      "id": "icpc-oj-atcoder",
+      "name": "AtCoder",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "AtCoder 提交同步（社区镜像 + 可选官网直连）、公开题库、难度回填、赛事日历与题面",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-atcoder-v1.0.0/icpc-oj-atcoder-1.0.0.zip",
+      "sha256": "da310992839eb940fc1ef4fc521c8a2a2dfaee0cce16c362a5fc36e21b60db3b",
+      "size": 19364,
+      "apiVersion": 1
+    },
+    {
+      "id": "icpc-oj-codeforces",
+      "name": "Codeforces",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "Codeforces 提交同步、公开题库、难度回填与赛事日历（官方 API，匿名可用）",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-codeforces-v1.0.0/icpc-oj-codeforces-1.0.0.zip",
+      "sha256": "0c0a3e543ca2b94aad5d4819fc096ec05adf621c75245ff7f867967c1b6cfb63",
+      "size": 13532,
+      "apiVersion": 1
+    },
+    {
+      "id": "icpc-oj-luogu",
+      "name": "洛谷",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "洛谷 提交同步（需配置 Cookie）、公开题库、难度回填、赛事日历与题面",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-luogu-v1.0.0/icpc-oj-luogu-1.0.0.zip",
+      "sha256": "154d8b4da1fd4f640092650af6b428655c15cae8edac5e2b614a3964017829d4",
+      "size": 18522,
+      "apiVersion": 1
+    },
+    {
+      "id": "icpc-oj-nowcoder",
+      "name": "牛客",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "牛客 提交同步（主站在线编程 + ACM 练习 + 竞赛提交）、公开题库、难度回填与赛事日历",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-nowcoder-v1.0.0/icpc-oj-nowcoder-1.0.0.zip",
+      "sha256": "3d156d90693342dbc353f75a36660ff28e100a9de161ab81e439534fb7227b13",
+      "size": 15933,
+      "apiVersion": 1
+    }
+  ]
 }
