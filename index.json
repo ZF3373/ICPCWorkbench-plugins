@@ -4,13 +4,13 @@
     {
       "id": "icpc-oj-atcoder",
       "name": "AtCoder",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "kind": "platform",
       "description": "AtCoder 提交同步（社区镜像 + 可选官网直连）、公开题库、难度回填、赛事日历与题面",
       "author": "ZF3373",
-      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-atcoder-v1.0.1/icpc-oj-atcoder-1.0.1.zip",
-      "sha256": "a307578387aacf66e42c37ea5289552783e56ff5bdcfb2a62d042d61413dad24",
-      "size": 19390,
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-atcoder-v1.0.2/icpc-oj-atcoder-1.0.2.zip",
+      "sha256": "cd3ab0aef1e621b5605230c04ff1a0049bba7697e59f508c4e604dbe7cc39f87",
+      "size": 19993,
       "apiVersion": 1
     },
     {
