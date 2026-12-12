@@ -48,6 +48,102 @@
       "sha256": "3d156d90693342dbc353f75a36660ff28e100a9de161ab81e439534fb7227b13",
       "size": 15933,
       "apiVersion": 1
+    },
+    {
+      "id": "icpc-oj-daimayuan",
+      "name": "代码源",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "代码源（bs.daimayuan.top）提交同步（需配置 sid Cookie）、公开题库、难度回填与赛事日历",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-daimayuan-v1.0.0/icpc-oj-daimayuan-1.0.0.zip",
+      "sha256": "a3b24a0d859a82fba45b79c0a9142aa6a8d706cfe38ca2c666706440139455a9",
+      "size": 25268,
+      "apiVersion": 1
+    },
+    {
+      "id": "icpc-oj-dashoj",
+      "name": "DashOJ",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "DashOJ 提交同步（评测记录页对游客开放，无需 Cookie）、公开题库、难度回填与赛事日历",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-dashoj-v1.0.0/icpc-oj-dashoj-1.0.0.zip",
+      "sha256": "47cc638b8527479994ef8f357cb7ef2b2810a6ae1259b82ae95ff066027f68a9",
+      "size": 22764,
+      "apiVersion": 1
+    },
+    {
+      "id": "icpc-oj-jisuanke",
+      "name": "计蒜客",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "计蒜客提交同步（需配置 Cookie，按参加过的比赛逐赛拉取）、题库、难度回填、赛事日历与参赛归因",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-jisuanke-v1.0.0/icpc-oj-jisuanke-1.0.0.zip",
+      "sha256": "0e19154e8be4bd5a7a2a9cdf771adfbdc8ad0a57a13991f06922634acac37bf1",
+      "size": 27556,
+      "apiVersion": 1
+    },
+    {
+      "id": "icpc-oj-leetcode",
+      "name": "LeetCode",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "力扣中国（leetcode.cn）提交同步（需配置 Cookie）、公开题库、难度回填与赛事日历",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-leetcode-v1.0.0/icpc-oj-leetcode-1.0.0.zip",
+      "sha256": "aa985fc5e42f398e86fd4ff5013004c2b8b0713f8b94ddd37003ef236308d1b2",
+      "size": 26224,
+      "apiVersion": 1
+    },
+    {
+      "id": "icpc-oj-pta",
+      "name": "PTA",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "PTA / 拼题A（pintia.cn）提交同步（公开题集免 Cookie，Cookie 用于扩展「我加入的题集」）、公开题库、赛事日历，可由凭据反查账号",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-pta-v1.0.0/icpc-oj-pta-1.0.0.zip",
+      "sha256": "6ac23d0d12cdc6863e47d8e08657f5687e21ec3b825cbe2405ebde7b7582fd43",
+      "size": 15423,
+      "apiVersion": 1
+    },
+    {
+      "id": "icpc-oj-qoj",
+      "name": "QOJ",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "QOJ 提交同步（需配置 Cookie 与浏览器 UA，提交页经桌面壳内嵌 WebView 同源抓取）、ICPC/CCPC 榜单难度回填与参赛归因",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-qoj-v1.0.0/icpc-oj-qoj-1.0.0.zip",
+      "sha256": "e2ca3dc8cc96bc4d43a0f580c97627c76204e2921aba3fd6cce4ec251a2a8a54",
+      "size": 27752,
+      "apiVersion": 1
+    },
+    {
+      "id": "icpc-oj-shumeng",
+      "name": "曙梦OJ",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "曙梦 OJ（oj.shumeng.tech）提交同步（需配置 sid Cookie，可由凭据反查账号）、公开题库与难度回填",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-shumeng-v1.0.0/icpc-oj-shumeng-1.0.0.zip",
+      "sha256": "2502bd568a04dc25fec64076751d83989f70184c30b30419ee46e5c10a26176a",
+      "size": 25298,
+      "apiVersion": 1
+    },
+    {
+      "id": "icpc-oj-vjudge",
+      "name": "VJudge",
+      "version": "1.0.0",
+      "kind": "platform",
+      "description": "VJudge 提交同步（记录接口经桌面壳内嵌 WebView 同源抓取），并为转发行补原站提交号以与原 OJ 记录去重",
+      "author": "ZF3373",
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-oj-vjudge-v1.0.0/icpc-oj-vjudge-1.0.0.zip",
+      "sha256": "fa2dbd52e4d970b344ecfd3177b17f0d292c167443b3ee30186f49d758421f95",
+      "size": 9489,
+      "apiVersion": 1
     }
   ]
 }
