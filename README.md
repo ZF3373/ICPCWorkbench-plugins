@@ -36,7 +36,7 @@
 | `id` | 是 | 插件 id，与包内 `plugin.json` 的 `id` 一致 |
 | `name` | 是 | 显示名称 |
 | `version` | 是 | 版本号 |
-| `kind` | 是 | 插件类型：`platform` / `review-scheduler` / `ai-provider` |
+| `kind` | 是 | 插件类型：`platform` / `feature` / `review-scheduler` / `ai-provider` |
 | `apiVersion` | 是 | 插件接口版本，当前为 `1` |
 | `downloadUrl` | 是 | 插件 zip 包的下载地址 |
 | `sha256` | 强烈建议 | zip 包的 SHA-256，下载后比对，不一致则拒绝安装 |
