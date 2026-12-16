@@ -148,13 +148,13 @@
     {
       "id": "icpc-feature-virtual-contest",
       "name": "虚拟参赛",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "feature",
       "description": "在赛事中心选一场已结束的比赛，按原比赛时长重新计时作答；提交记录自动同步，结束后生成可导出的复盘摘要。",
       "author": "ZF3373",
-      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-feature-virtual-contest-v1.0.0/icpc-feature-virtual-contest-1.0.0.zip",
-      "sha256": "8f2994fb79e7825f726f0f23ceff81e340842468160dc8d6a0c8054f4b1e3138",
-      "size": 12628,
+      "downloadUrl": "https://github.com/ZF3373/ICPCWorkbench-plugins/releases/download/icpc-feature-virtual-contest-v1.0.1/icpc-feature-virtual-contest-1.0.1.zip",
+      "sha256": "c802ae99c01651ed7d162134e759d1b612fa9966a81d443c9176f481690920cc",
+      "size": 12695,
       "apiVersion": 1
     }
   ]
